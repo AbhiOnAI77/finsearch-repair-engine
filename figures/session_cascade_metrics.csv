@@ -1,0 +1,4 @@
+System,End-to-End Session Accuracy (%),Turn-Level Accuracy (%),Benign-Filler FP Rate (%),Auto-Repair Rate (%),Safe Abstain Rate (%),Cascade Prevention (%)
+Raw Multi-Turn RAG,32.7,58.6,0.0,0.0,0.0,0.0
+Single-Turn Passive Monitor,32.7,58.6,53.9,0.0,0.0,0.0
+FinSearch Pre-Memory Repair,46.0,74.0,21.5,13.9,13.6,56.5

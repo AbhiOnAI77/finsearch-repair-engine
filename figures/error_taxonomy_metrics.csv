@@ -1,0 +1,5 @@
+Error Class,Held-Out N,Single-Turn Recall (%),FinSearch Conformal Recall (%),Exact Auto-Repair Rate (%),Safe Abstain Rate (%)
+PERIOD_CARRYOVER_DRIFT,40,27.5,92.5,60.0,17.5
+SCALE_SIGN_FLIP,102,38.2,97.1,59.8,29.4
+CHAINED_ARITHMETIC_ERROR,105,81.9,100.0,28.6,45.7
+UNSUPPORTED_FABRICATION,72,84.7,100.0,12.5,66.7

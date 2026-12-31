@@ -1,0 +1,5 @@
+Model,Features,ROC-AUC,AUC 95% CI,F1 (tau=0.5),Precision,Recall (tau=0.5),Conformal Recall (alpha=5%),Benign-Filler FP (%),Overall Clean FP (%),ECE,Brier
+1. Single-Turn Surface (Baseline),5,0.7448,"[0.705, 0.782]",0.648,0.6817,0.6176,0.9843,51.13,30.67,0.0698,0.1984
+2. + Conversational Severity Filter,9,0.756,"[0.718, 0.797]",0.6614,0.671,0.652,0.9749,61.65,34.0,0.0766,0.1954
+3. + 10-K Table/Period/Scale Grounding,15,0.9001,"[0.876, 0.925]",0.8292,0.8215,0.837,0.9906,35.34,19.33,0.0431,0.129
+4. Full FinSearch (+ Multi-Turn Chained),21,0.9249,"[0.903, 0.943]",0.8594,0.8567,0.8621,0.9812,20.3,15.33,0.0536,0.1106
